@@ -646,7 +646,7 @@
     },
     {
       "file": "assets/images/office_dark.png",
-      "error": "[Errno 2] No such file or directory: 'E:\\\\1.ВИДОСЫ\\\\AI youtube\\\\Хэллоуин 2026\\\\1-scare-kostya\\\\runs\\\\kimi-k3.1-pro\\\\assets\\\\images\\\\office.png'",
+      "error": "[Errno 2] No such file or directory: '.../1-scare-kostya\\\\runs\\\\kimi-k3.1-pro\\\\assets\\\\images\\\\office.png'",
       "resolved": true
     },
     {

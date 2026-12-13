@@ -19,7 +19,7 @@ All three games are in English and run fully offline.
 
 | | Game | Model · agent | Spent of $25 | Place |
 |---|---|---|---|---|
-| 🥇 | [Night Shift at Pumpkin Pete's](episode-2-five-nights/gemini-4-argon/): [play](https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/) | Gemini 4 Argon · Antigravity | $20.41 | 1st |
+| 🥇 | [Night Shift at Pumpkin Pete's](episode-2-five-nights/gemini-4-argon/): [play](https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/gemini-4-argon/) | Gemini 4 Argon · Google agent | $20.41 | 1st |
 | 🥈 | [Night Shift at Pumpkin Pete's](episode-2-five-nights/claude-opus-5.5/): [play](https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/claude-opus-5.5/) | Claude Opus 5.5 · Claude Code | $22.30 | 2nd |
 | 🥉 | [Night Shift at Pumpkin Pete's](episode-2-five-nights/kimi-k3.1-pro/): [play](https://kostikoneuro.github.io/ai-horror-games/episode-2-five-nights/kimi-k3.1-pro/) | Kimi K3.1 Pro · Kimi Code | $13.31 | 3rd |
 
@@ -37,7 +37,7 @@ All three games are in English and run fully offline.
   [`follow-up-prompt.md`](episode-2-five-nights/follow-up-prompt.md) and
   [`follow-up-prompt-compete.md`](episode-2-five-nights/follow-up-prompt-compete.md). Opus only got "continue"
   after it hit the API key limit.
-- Opus and Kimi ran through CometAPI (the series sponsor provided the API credits). Argon ran in Antigravity on a
+- Opus and Kimi ran through CometAPI (the series sponsor provided the API credits). Argon ran in Google's own agent app on a
   regular Google subscription; its tokens were priced at the same rate so every model had the same $25. All images,
   voices, sound effects and music were generated through CometAPI.
 - Each folder has the model's own `ASSET_MANIFEST.md` (how every asset was made and what it cost). The models'
@@ -60,7 +60,7 @@ camera / microphone access: everything stays in your browser, nothing is sent an
 | | Game | Model · agent | Spent of $25 | Place |
 |---|---|---|---|---|
 | 🥇 | [Forty Days](episode-1-scare-kostya/claude-opus-5.5/) — [play](https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/claude-opus-5.5/game/) | Claude Opus 5.5 · Claude Code | $24.56 | 1st |
-| 🥈 | [Protocol: Don't Look](episode-1-scare-kostya/gemini-4-argon/) — [play](https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/gemini-4-argon/game/) | Gemini 4 Argon · Antigravity | $6.62 | 2nd |
+| 🥈 | [Protocol: Don't Look](episode-1-scare-kostya/gemini-4-argon/) — [play](https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/gemini-4-argon/game/) | Gemini 4 Argon · Google agent | $6.62 | 2nd |
 | 🥉 | [The Shift](episode-1-scare-kostya/kimi-k3.1-pro/) — [play](https://kostikoneuro.github.io/ai-horror-games/episode-1-scare-kostya/kimi-k3.1-pro/) | Kimi K3.1 Pro · Kimi Code | $10.70 | 3rd |
 
 - **Forty Days** (Opus) — point-and-click, the mouse is your flashlight. Your late grandma's Soviet apartment,
@@ -77,7 +77,7 @@ camera / microphone access: everything stays in your browser, nothing is sent an
 - Kimi and Argon stopped with most of their budget unused, so they got follow-up messages asking them to push
   further ([`follow-up-prompt.md`](episode-1-scare-kostya/follow-up-prompt.md)). Opus only got "continue" after
   interruptions.
-- Opus and Kimi ran through CometAPI (the episode's sponsor provided the API credits). Argon ran in Antigravity on
+- Opus and Kimi ran through CometAPI (the episode's sponsor provided the API credits). Argon ran in Google's own agent app on
   a regular Google subscription; its tokens were priced at the same rate so every model had the same $25.
 - Each folder has the model's own `ASSET_MANIFEST.md` (how every asset was made and what it cost) and
   `HOW_TO_RUN.md`. The asset-generation scripts in `tools/` / `scripts/` are the models' own; they need your own
