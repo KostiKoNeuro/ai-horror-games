@@ -93,4 +93,10 @@ Python 3 and Chrome / Firefox:
 
 
 ---
-Made for the YouTube channel **Nerdy Kostya** (RU: «Ботанутый Костя»). License: [MIT](LICENSE).
+Made for the YouTube channel **Nerdy Kostya** (RU: «Ботанутый Костя»). License: all rights reserved, see [LICENSE](LICENSE).
+
+## License · Лицензия
+
+© 2026 Ботанутый Костя. All rights reserved. Play and read the code freely; copying, re-uploading the games to other sites (Yandex Games, Poki, CrazyGames, itch.io…) or selling them needs written permission. Details and third-party licenses: [LICENSE](LICENSE). Original: https://rating.kostya.app
+
+Играть и смотреть код можно; копировать, перезаливать игры на другие площадки и продавать — только с письменного разрешения. Подробно: [LICENSE](LICENSE).

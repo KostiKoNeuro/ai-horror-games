@@ -1,21 +1,29 @@
-MIT License
+© 2026 Ботанутый Костя (KostiKoNeuro). All rights reserved.
+Оригинал: https://rating.kostya.app · YouTube: https://www.youtube.com/@kosti_neuro
 
-Copyright (c) 2026 KostiKoNeuro (Nerdy Kostya)
+RU
+Игры и код в этом репозитории сделаны для канала «Ботанутый Костя».
+Можно: играть, смотреть код, изучать его и запускать у себя для себя.
+Нельзя без письменного разрешения автора: копировать и перезаливать игры на другие сайты
+и площадки (Яндекс Игры, Poki, CrazyGames, itch.io, Game Distribution, VK Play и любые другие),
+выдавать их за свои, продавать, встраивать в чужие сайты и использовать в коммерческих целях.
+Разрешение: https://t.me/kosti_neuro
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+EN
+The games and code in this repository were made for the «Ботанутый Костя» YouTube channel.
+You may: play the games, read and study the code, and run it locally for yourself.
+Without the author's written permission you may not: copy or re-upload the games to other
+sites or platforms (Yandex Games, Poki, CrazyGames, itch.io, GameDistribution, VK Play or any other),
+present them as your own, sell them, embed them in other sites, or use them commercially.
+Permission requests: https://t.me/kosti_neuro
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Third-party components / Сторонние компоненты
+Библиотеки, шрифты, модели и звуки сторонних авторов остаются под своими лицензиями;
+условия выше на них не распространяются. Third-party libraries, fonts, models and sounds
+keep their own licenses; the terms above do not apply to them.
+Libraries: three.js — MIT
+Fonts (SIL Open Font License unless stated otherwise): Creepster, VT323
+License and credits files:
+  episode-2-five-nights/claude-opus-5.5/assets/fonts/OFL_Creepster.txt
+  episode-2-five-nights/claude-opus-5.5/assets/fonts/OFL_VT323.txt
+  episode-2-five-nights/gemini-4-argon/assets/audio/bgm_credits.mp3
